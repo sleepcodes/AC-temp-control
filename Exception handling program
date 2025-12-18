@@ -1,0 +1,16 @@
+#simple Python condition practice
+while True:
+    try:
+        temp = int(input())
+        if temp >= 75:
+            print("The AC will be turned on!")
+            break
+        elif temp <= 62:
+            print("The AC will be turned off now!")
+            break
+        else:
+            print("Is this current temperature ok? If not, adjust the settings.")
+            break 
+    except ValueError:
+        print("You must enter in a number!")
+        continue
